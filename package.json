@@ -1,0 +1,29 @@
+{
+  "name": "iconv-nano-treeshake-demo",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "tsdown"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.9.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.9.0",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "tsdown": "^0.23.0",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "iconv-lite": "^0.7.3",
+    "iconv-nano": "^0.0.2"
+  }
+}

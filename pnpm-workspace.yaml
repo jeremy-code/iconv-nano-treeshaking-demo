@@ -1,0 +1,2 @@
+minimumReleaseAgeExclude:
+  - iconv-nano@0.0.2
