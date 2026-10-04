@@ -2,7 +2,7 @@ import * as iconv from "iconv-nano";
 
 // "48656c6c6f20776f726c6421"
 console.log(iconv.ascii.encode("Hello world!").toHex());
-// "Hello wolrd!"
+// "Hello world!"
 console.log(iconv.ascii.decode(Uint8Array.fromHex("48656c6c6f20776f726c6421")));
 
 // "3dd805de"
